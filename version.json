@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "0.1.5.8",
-  "notes": "自习室成员改为「房主 / 成员 N」显示；自习室页可看到正在使用的白名单应用名；成员倒计时改为本地秒级刷新、每 6 秒对时校准；移除应用内技术文档入口。",
+  "versionCode": 43,
+  "versionName": "0.1.5.10",
+  "notes": "暂停满 3 分钟两级提醒；临时使用 1 分钟提前退出即取消并计入打断；统计导出可选时间范围；修复白名单应用使用时长未记录；修复结束弹窗与统计口径不一致。",
   "url": "https://h5coml.vivo.com.cn/h5coml/appdetail_h5/browser_v2/index.html?appId=5405378"
 }
